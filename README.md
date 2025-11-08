@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides read-only tools for browsing and searching Reddit content through Reddit's official API. Built with **FastMCP** for seamless integration and automatic serialization. This server allows you to search for posts, read post details, and get subreddit information through MCP-compatible clients.
 
+<a href="https://glama.ai/mcp/servers/@GeLi2001/reddit-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@GeLi2001/reddit-mcp/badge" alt="Reddit Tool MCP server" />
+</a>
+
 ## Features
 
 - 🔍 **Search Posts**: Search for posts in specific subreddits with various sorting and filtering options
